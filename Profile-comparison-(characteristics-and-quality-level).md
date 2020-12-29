@@ -1,0 +1,9 @@
+
+Profile content comparison
+
+[[images/compareprofcontent.png]{ width=50% }
+
+Quality level comparison (follows flowchart in Figure 16 in the MOCCA report)
+
+Qclevel order (best to worst)
+qc={'SPI','CCH','GSH','UDASH','COR:ICES','OCL','COR','ICE'};
