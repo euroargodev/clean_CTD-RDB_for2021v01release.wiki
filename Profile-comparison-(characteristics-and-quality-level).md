@@ -1,7 +1,8 @@
 
 Profile content comparison
 
-[[images/compareprofcontent.png]]
+[[images/compareprofcontent.png | height = 400px ]]
+
 
 Quality level comparison (follows flowchart in Figure 16 in the MOCCA report)
 
