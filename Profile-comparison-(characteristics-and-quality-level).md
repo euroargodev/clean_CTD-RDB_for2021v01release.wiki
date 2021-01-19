@@ -8,5 +8,6 @@ Profile content (pc) comparison (in order of preference)
 
 Quality level (qc) comparison (follows flowchart in Figure 16 in the MOCCA report)
 
-Qclevel order (best to worst)
+1. Qclevel order (best to worst)
 qc={'SPI','CCH','GSH','UDASH','COR:ICES','OCL','COR','ICE'};
+2. Source (Codes from Coriollis)
