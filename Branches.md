@@ -6,10 +6,7 @@ This information was shared with Christine Coatanoan (@IFREMER), who created an 
 
 The scripts used to clean the CTD-RDB 2020v1 are stored in the **master** branch.
 
-    clean2020v01_NScorr
-    Updated 2 months ago by imab4bsh
-    4
-    1
+Afterwards, profiles obtained from UDASH and ICES were added in the Nordic Seas (same ones as for the 2019v1 - MOCCA report), as well as new profiles obtained from PIs. Moreover, UDASH profiles were added to the previously empty boxes in the Europe/Asia sector of the Arctic Ocean.
 
-check2019v01
-Updated 3 months ago by imab4bsh 
+The branch **clean2020v01_NScorr** stores the scripts for the extra corrections applied in the Nordic Seas boxes as described in the MOCCA report (removal of profiles in fjords, source values changes, and removal of and outliers based on time series of interpolated salinity in the deep basins).
+
