@@ -1,9 +1,9 @@
-Welcome to the clean CTD-RDB wiki!
+Welcome to the wiki!
 
-All the scripts used to improve the contents of the CTD-RDB for Argo DMQC (v2019) in preparation for the 2021v1 version are stored in this repository. It does not include the scripts use to add new profiles.
+All the scripts used to improve the contents of the CTD-RDB for Argo DMQC in preparation for the 2021v1 version are stored in this repository. It does not include the scripts use to add new profiles.
 
 The improvements are:
-* Remove bad data: 
+> * Remove bad data: 
 > * Remove bad samples (out of range and incomplete pressure-temperature-salinity triplets)
 > * Remove profiles that do not fit the selection criteria (out of box limits, shallower than 900 dbar, non monotonically increasing pressure)
 * Remove duplicates
