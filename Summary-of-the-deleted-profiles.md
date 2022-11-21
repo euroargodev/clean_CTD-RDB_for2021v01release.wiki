@@ -5,7 +5,7 @@ The duplicated profiles that were deleted were identified because they were:
 * Content duplicates: 21075 (12,42% of the total) - see 3. Remove content duplicates
 * Nearby duplicates: 1887 (1,11% of the total) - see 4. Remove near metadata (nearby) duplicate
 
-Detailed results for each one of the boxes and regions can be found in a this [spreadsheet](https://drive.google.com/file/d/1GiSq_1hNKvctxXo7gtDkV3ckVr9Imm5n/view?usp=sharing)
+Detailed results for each one of the boxes and regions can be found in a this [spreadsheet](https://github.com/euroargodev/clean_CTD-RDB_for2021v01release/blob/master/clean_ctdrdb2020v1_results.xlsx)
 
 
 
